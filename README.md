@@ -10,7 +10,21 @@ To write a python program to find the rank of a matrix
 ### Step 3: Using the np.linalg.matrix_rank(), we can find the rank of the given matrix.
 ### Step 4: 
 ## Program:
+```
+#Program to find the rank of a matrix.
+#Developed by: Monika V
+#RegisterNumber: 212225100028
+import os
+os.environ["OPENBLAS_NUM_THREADS"]="1"
+import numpy as np
+a=np.array( [[3,2,5],[1,1,2],[3,3,6]])
+solution=np.linalg.matrix_rank(a)
+print(solution)
+
+```
 ## Output:
+<img width="1043" height="677" alt="image" src="https://github.com/user-attachments/assets/9492510e-7414-4f51-8e27-f4882a1ecc50" />
+
 ## Result:
 Thus the rank for the given matrix is successfully solved by  using a python program.
 
