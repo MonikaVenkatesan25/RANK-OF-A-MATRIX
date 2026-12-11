@@ -5,10 +5,10 @@ To write a python program to find the rank of a matrix
 1. 	Hardware – PCs
 2. 	Anaconda – Python 3.7 Installation / Moodle-Code Runner
 ## Algorithm:
-### Step 1: 
-### Step 2: 
+### Step 1: Start the program and import the NumPy library.
+### Step 2: Set the environment variable OPENBLAS_NUM_THREADS to 1 to limit the number of OpenBLAS threads.
 ### Step 3: Using the np.linalg.matrix_rank(), we can find the rank of the given matrix.
-### Step 4: 
+### Step 4: Store the calculated rank in the variable solution and display the result using print(solution). Then Stop.
 ## Program:
 ```
 #Program to find the rank of a matrix.
